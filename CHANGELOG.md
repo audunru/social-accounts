@@ -1,3 +1,11 @@
+# [14.0.0](https://github.com/audunru/social-accounts/compare/v13.0.0...v14.0.0) (2026-12-22)
+
+* feat!: require PHP 8.4 ([#158](https://github.com/audunru/social-accounts/issues/158)) ([7fde262](https://github.com/audunru/social-accounts/commit/7fde2627a3019dfd439bc5b2d0a7ba1b1f8cf251))
+
+### BREAKING CHANGES
+
+* PHP 8.4 is now the minimum required version.
+
 # [13.0.0](https://github.com/audunru/social-accounts/compare/v12.0.0...v13.0.0) (2026-11-17)
 
 
